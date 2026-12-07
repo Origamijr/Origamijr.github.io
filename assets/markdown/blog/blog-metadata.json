@@ -1,0 +1,167 @@
+{
+  "posts": [
+    {
+      "filename": "20261203_vibe_coding.md",
+      "title": "Current Stance on Vibe Coding",
+      "date": "2026-12-05",
+      "year_month": "2026-12",
+      "update": "",
+      "tags": [
+        "tech",
+        "website"
+      ],
+      "preview": "As per my [previous post](blog:20261122_ai_phd.md), I'm currently trying to update my stance on AI. Since coding is a large part of my research and on of my core hobbies, A...",
+      "slug": "current-stance-on-vibe-coding",
+      "aliases": [],
+      "mentioned_by": []
+    },
+    {
+      "filename": "20261122_ai_phd.md",
+      "title": "Doing a PhD in the Age of AI",
+      "date": "2026-11-23",
+      "year_month": "2026-11",
+      "update": "",
+      "tags": [
+        "tech",
+        "research"
+      ],
+      "preview": "We face quite a dilemma in academia. Just last week, an anthropic employee announced that AI had proven the general form of the Riemann hypothesis, one of the so called...",
+      "slug": "doing-a-phd-in-the-age-of-ai",
+      "aliases": [],
+      "mentioned_by": [
+        "20261203_vibe_coding.md"
+      ]
+    },
+    {
+      "filename": "20261103_electoralism.md",
+      "title": "The Chasm of Democracy",
+      "date": "2026-11-03",
+      "year_month": "2026-11",
+      "update": "2026-11-22",
+      "tags": [
+        "philosophy"
+      ],
+      "preview": "As I type this at 2 a.m. in the morning, I am simultaneously excited and terrified to know the results of the midterm elections today/tomorrow. While most coverage seems to...",
+      "slug": "the-chasm-of-democracy",
+      "aliases": [],
+      "mentioned_by": []
+    },
+    {
+      "filename": "20260907_design_update.md",
+      "title": "Design is my passion",
+      "date": "2026-09-08",
+      "year_month": "2026-09",
+      "update": "",
+      "tags": [
+        "website"
+      ],
+      "preview": "I decided to do a minor rehaul of this website to give it a little bit more personality. This post is just a quick rundown of the key changes and...",
+      "slug": "design-is-my-passion",
+      "aliases": [],
+      "mentioned_by": []
+    },
+    {
+      "filename": "20260908_big_four.md",
+      "title": "The Big Four",
+      "date": "2026-09-07",
+      "year_month": "2026-09",
+      "update": "",
+      "tags": [
+        "projects"
+      ],
+      "preview": "Like many other people (programmers in particular) my life is a constant cycle of getting ideas for side projects, getting close to or even completing a minimum viable product, and...",
+      "slug": "the-big-four",
+      "aliases": [],
+      "mentioned_by": [
+        "20261203_vibe_coding.md"
+      ]
+    },
+    {
+      "filename": "LD_ai.md",
+      "title": "[LD] Opinions on AI",
+      "date": "2026-04-21",
+      "year_month": "2026-04",
+      "update": "2026-06-11",
+      "tags": [
+        "tech"
+      ],
+      "preview": "This entry needs to be prefaced with a bit of background to make clear the context I'm coming from and my possible biases. I have a decently strong background in...",
+      "slug": "ld-opinions-on-ai",
+      "aliases": [],
+      "mentioned_by": [
+        "20261122_ai_phd.md"
+      ]
+    },
+    {
+      "filename": "20260528_peda.md",
+      "title": "My Naive Pedagogy",
+      "date": "2026-05-28",
+      "year_month": "2026-05",
+      "update": "",
+      "tags": [
+        "philosophy"
+      ],
+      "preview": "A Canadian survey of children in developing countries found that when asked what they would do if they were the president of their country, most children chose to say they...",
+      "slug": "my-naive-pedagogy",
+      "aliases": [],
+      "mentioned_by": []
+    },
+    {
+      "filename": "20260519_tcgren.md",
+      "title": "TCG Renaissance?",
+      "date": "2026-05-19",
+      "year_month": "2026-05",
+      "update": "",
+      "tags": [
+        "games"
+      ],
+      "preview": "> \"I am convinced, the way one plays chess always reflects the player's personality. If something defines his character, then it will also define his way of playing.\" -Vladmir Kramnik...",
+      "slug": "tcg-renaissance",
+      "aliases": [],
+      "mentioned_by": []
+    },
+    {
+      "filename": "20260416_test.md",
+      "title": "Test Post",
+      "date": "2026-04-16",
+      "year_month": "2026-04",
+      "update": "",
+      "tags": [
+        "website"
+      ],
+      "preview": "Testing a post made directly from github to see if workflows will automatically update the metadata, subsequently posting this directly to the website with the correct date and tags.",
+      "slug": "test-post",
+      "aliases": [],
+      "mentioned_by": []
+    },
+    {
+      "filename": "20260415_recon.md",
+      "title": "Site Reconstruction",
+      "date": "2026-04-15",
+      "year_month": "2026-04",
+      "update": "",
+      "tags": [
+        "website"
+      ],
+      "preview": "After about 2 years of site inactivity, Finally got around to redoing the site. For a while I've wanted to abandon my [old site](https://github.com/Origamijr/CapitalistManifestoDesu), which was built using the Angular...",
+      "slug": "site-reconstruction",
+      "aliases": [],
+      "mentioned_by": []
+    },
+    {
+      "filename": "20260415_first.md",
+      "title": "First Post",
+      "date": "2026-04-14",
+      "year_month": "2026-04",
+      "update": "",
+      "tags": [
+        "website"
+      ],
+      "preview": "Testing",
+      "slug": "first-post",
+      "aliases": [],
+      "mentioned_by": []
+    }
+  ],
+  "generated": "2026-12-07T11:47:22.720690"
+}
