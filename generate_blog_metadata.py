@@ -11,6 +11,8 @@ served as blog.html?post=<slug>. When a slug changes, the old one is kept in
 Cross-links: in a post, write [text](blog:<filename>) or [text](blog:<filename>#section)
 (".md" optional). The page rewrites these to the target's current URL, and this
 script records them in each target's `mentioned_by` list.
+
+AI coded and reviewed.
 """
 
 import os

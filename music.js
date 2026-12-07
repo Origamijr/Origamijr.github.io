@@ -1,5 +1,6 @@
 // Shared music list rendering (used by index.html and music.html)
-// VIBE CODED
+// AI CODED. NOT REVIEWED.
+// TODO review code
 
 const MUSIC_CSV = 'assets/files/music-list.csv';
 // Rating dimensions (0-5) and their definitions, shown on hover

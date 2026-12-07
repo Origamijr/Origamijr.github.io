@@ -1,6 +1,7 @@
 /**
  * Parse frontmatter from markdown.
  * Frontmatter is YAML between --- delimiters at the start of the file.
+ * AI coded and reviewed.
  * Returns { frontmatter: object, content: string }
  */
 function parseFrontmatter(src) {
@@ -48,6 +49,7 @@ function parseFrontmatter(src) {
 
 /**
  * Convert markdown to HTML.
+ * AI coded and sorta reviewed. I'm completely oblivious to how to write regexes
  * Supports: headings, bold, italic, links, images, inline code,
  *           fenced code blocks, indented code blocks, blockquotes,
  *           ordered/unordered lists, paragraphs, raw HTML.
@@ -205,6 +207,7 @@ function markdownToHtml(src) {
 /**
  * Load markdown from a file, convert to HTML, and inject into a DOM element.
  * The parsed frontmatter is returned so callers can use it as metadata.
+ * AI coded and reviewed.
  * Returns { frontmatter } after updating the DOM.
  */
 async function loadMarkdown(mdPath, elementId) {
@@ -223,6 +226,7 @@ async function loadMarkdown(mdPath, elementId) {
 
 /**
  * Fuzzy match search.
+ * AI coded and reviewed. TODO We can probably have a stronger fuzzy search
  * Returns true if all characters of searchTerm appear in text in order.
  */
 function fuzzyMatch(searchTerm, text) {

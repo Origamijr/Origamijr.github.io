@@ -1,9 +1,24 @@
 {
   "posts": [
     {
+      "filename": "20261203_vibe_coding.md",
+      "title": "Current Stance on Vibe Coding",
+      "date": "2026-12-05",
+      "year_month": "2026-12",
+      "update": "",
+      "tags": [
+        "tech",
+        "website"
+      ],
+      "preview": "As per my [previous post](blog:20261122_ai_phd.md), I'm currently trying to update my stance on AI. Since coding is a large part of my research and on of my core hobbies, A...",
+      "slug": "current-stance-on-vibe-coding",
+      "aliases": [],
+      "mentioned_by": []
+    },
+    {
       "filename": "20261122_ai_phd.md",
       "title": "Doing a PhD in the Age of AI",
-      "date": "2026-11-22",
+      "date": "2026-11-23",
       "year_month": "2026-11",
       "update": "",
       "tags": [
@@ -13,14 +28,16 @@
       "preview": "We face quite a dilemma in academia. Just last week, an anthropic employee announced that AI had proven the general form of the Riemann hypothesis, one of the so called...",
       "slug": "doing-a-phd-in-the-age-of-ai",
       "aliases": [],
-      "mentioned_by": []
+      "mentioned_by": [
+        "20261203_vibe_coding.md"
+      ]
     },
     {
       "filename": "20261103_electoralism.md",
       "title": "The Chasm of Democracy",
       "date": "2026-11-03",
       "year_month": "2026-11",
-      "update": "",
+      "update": "2026-11-22",
       "tags": [
         "philosophy"
       ],
@@ -55,7 +72,9 @@
       "preview": "Like many other people (programmers in particular) my life is a constant cycle of getting ideas for side projects, getting close to or even completing a minimum viable product, and...",
       "slug": "the-big-four",
       "aliases": [],
-      "mentioned_by": []
+      "mentioned_by": [
+        "20261203_vibe_coding.md"
+      ]
     },
     {
       "filename": "LD_ai.md",
@@ -144,5 +163,5 @@
       "mentioned_by": []
     }
   ],
-  "generated": "2026-11-22T23:36:12.363352"
+  "generated": "2026-12-05T05:23:52.857286"
 }

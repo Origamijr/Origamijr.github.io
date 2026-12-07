@@ -1,5 +1,5 @@
 /**
- * Generate navigation bar HTML
+ * Generate navigation bar HTML (AI coded, reviewed)
  * @param {string} activePage - The text content of the active nav link (e.g., 'Play', 'About', 'Create', 'Docs')
  * @returns {string} HTML for the navbar
  */

@@ -2,6 +2,7 @@
 """
 Generate projects metadata from markdown files.
 Run this script whenever you add/update projects.
+AI coded and reviewed.
 Output: assets/markdown/projects/projects-metadata.json
 """
 
@@ -46,7 +47,8 @@ def generate_projects_metadata():
         return
     
     projects = []
-    for md_file in sorted(projects_dir.glob('*.md')):
+    for md_file in sorted(projects_dir.rglob('*.md')):
+        if 'drafts' in str(md_file): continue
         with open(md_file, 'r') as f:
             content = f.read()
         
@@ -64,7 +66,8 @@ def generate_projects_metadata():
             'technologies': frontmatter.get('technologies', ''),
             'other': frontmatter.get('other', []) if isinstance(frontmatter.get('other'), list) else [frontmatter.get('other', '')],
             'date': frontmatter.get('date', ''),
-            'feature': int(frontmatter.get('feature', 0)) if frontmatter.get('feature') and str(frontmatter.get('feature')).isdigit() else (1 if frontmatter.get('feature') else 0)
+            'feature': int(frontmatter.get('feature', 0)) if frontmatter.get('feature') and str(frontmatter.get('feature')).isdigit() else (1 if frontmatter.get('feature') else 0),
+            'ai': frontmatter.get('ai', 'none'),
         }
         projects.append(project_meta)
     

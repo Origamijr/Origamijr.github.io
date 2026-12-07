@@ -1,3 +1,6 @@
+// AI Coded
+// TODO Review
+
 (function () {
 
 const PALETTE_HEX = [
