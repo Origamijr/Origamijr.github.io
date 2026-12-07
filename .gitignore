@@ -1,3 +1,5 @@
 assets/markdown/blog/drafts/*
+assets/markdown/blog/blog-metadata.json
 assets/markdown/projects/drafts/*
+assets/markdown/projects/projects-metadata.json
 artifacts/

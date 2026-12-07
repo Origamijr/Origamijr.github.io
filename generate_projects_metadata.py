@@ -58,7 +58,7 @@ def generate_projects_metadata():
         
         project_meta = {
             'filename': md_file.name,
-            'topic': frontmatter.get('topic', ''),
+            'path': md_file.relative_to(projects_dir).as_posix(),
             'status': frontmatter.get('status', ''),
             'purpose': frontmatter.get('purpose', ''),
             'collaborators': frontmatter.get('collaborators', ''),

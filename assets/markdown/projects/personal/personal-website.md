@@ -1,6 +1,5 @@
 ---
-feature: 5
-topic: ai
+topic: misc
 status: progress
 purpose: personal
 collaborators: solo

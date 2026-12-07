@@ -68,9 +68,9 @@
             }
         }
 
-        async function loadProjectContent(filename) {
+        async function loadProjectContent(path) {
             try {
-                const response = await fetch(`assets/markdown/projects/${filename}`);
+                const response = await fetch(`assets/markdown/projects/${path}`);
                 if (response.ok) {
                     return await response.text();
                 }
@@ -78,14 +78,14 @@
             } catch (e) {
                 // Fallback to GitHub raw content
                 try {
-                    const githubUrl = `https://raw.githubusercontent.com/Origamijr/Origamijr.github.io/master/assets/markdown/projects/${filename}`;
+                    const githubUrl = `https://raw.githubusercontent.com/Origamijr/Origamijr.github.io/master/assets/markdown/projects/${path}`;
                     const response = await fetch(githubUrl);
                     if (response.ok) {
-                        console.log(`Loaded ${filename} from GitHub fallback`);
+                        console.log(`Loaded ${path} from GitHub fallback`);
                         return await response.text();
                     }
                 } catch (githubError) {
-                    console.error(`Error loading project content for ${filename}:`, githubError);
+                    console.error(`Error loading project content for ${path}:`, githubError);
                 }
                 return null;
             }
@@ -194,7 +194,7 @@
             
             for (const project of projects) {
                 if (!projectsContent[project.filename]) {
-                    projectsContent[project.filename] = await loadProjectContent(project.filename);
+                    projectsContent[project.filename] = await loadProjectContent(project.path);
                 }
                 
                 const content = projectsContent[project.filename];
